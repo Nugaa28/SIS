@@ -1,0 +1,30 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Raw datasets
+data/raw/
+
+# Raw datasets
+data/raw/
+
+# Large processed datasets
+/data/processed/processed_transactions.csv
+
+# Temporary files
+*.log

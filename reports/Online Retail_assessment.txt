@@ -1,0 +1,115 @@
+============================================================
+       SIS DATASET INVESTIGATION REPORT
+============================================================
+Generated at: 2026-12-01 13:00:45.903313
+
+------------------------------------------------------------
+DATASET
+------------------------------------------------------------
+Online Retail.xlsx
+
+------------------------------------------------------------
+DATASET SHAPE
+------------------------------------------------------------
+rows: 541909
+columns: 8
+
+------------------------------------------------------------
+DATA QUALITY
+------------------------------------------------------------
+rows: 541909
+columns: 8
+missing_values: {'InvoiceNo': 0, 'StockCode': 0, 'Description': 1454, 'Quantity': 0, 'InvoiceDate': 0, 'UnitPrice': 0, 'CustomerID': 135080, 'Country': 0}
+duplicate_rows: 5268
+constant_columns: []
+memory_mb: 104.99
+
+------------------------------------------------------------
+PREPROCESSING DIAGNOSTICS
+------------------------------------------------------------
+total_rows: 541909
+cancellation_rows: 9288
+return_rows: 1336
+negative_quantity_rows: 10624
+invalid_dates: 0
+missing_customer_id: 135080
+duplicate_rows: 5268
+
+------------------------------------------------------------
+BUSINESS CLASSIFICATION
+------------------------------------------------------------
+regular_product: 538914
+shipping: 2110
+manual_adjustment: 572
+financial_adjustment: 90
+discount: 77
+sample: 63
+special_product: 37
+voucher: 34
+unverified: 12
+
+------------------------------------------------------------
+RETURN ANALYSIS
+------------------------------------------------------------
+negative_quantity_rows: 10624
+cancellation_negative_rows: 9288
+return_negative_rows: 1336
+cancellation_negative_value: 896812.49
+return_negative_value: 0.0
+
+------------------------------------------------------------
+TRANSACTION ANALYSIS
+------------------------------------------------------------
+unique_transactions: 25900
+quantity_mean: 9.55224954743324
+quantity_median: 3.0
+total_value: 9747747.934
+average_value: 17.987794876999644
+
+------------------------------------------------------------
+PRODUCT ANALYSIS
+------------------------------------------------------------
+unique_products: 4223
+top_products_by_quantity: {'WORLD WAR 2 GLIDERS ASSTD DESIGNS': 53847, 'JUMBO BAG RED RETROSPOT': 47363, 'ASSORTED COLOUR BIRD ORNAMENT': 36381, 'POPCORN HOLDER': 36334, 'PACK OF 72 RETROSPOT CAKE CASES': 36039, 'WHITE HANGING HEART T-LIGHT HOLDER': 35317, 'RABBIT NIGHT LIGHT': 30680, 'MINI PAINT SET VINTAGE ': 26437, 'PACK OF 12 LONDON TISSUES ': 26315, 'PACK OF 60 PINK PAISLEY CAKE CASES': 24753}
+total_revenue: 9747747.934000002
+top_products_by_revenue: {'DOTCOM POSTAGE': 206245.48, 'REGENCY CAKESTAND 3 TIER': 164762.19, 'WHITE HANGING HEART T-LIGHT HOLDER': 99668.47, 'PARTY BUNTING': 98302.98, 'JUMBO BAG RED RETROSPOT': 92356.03, 'RABBIT NIGHT LIGHT': 66756.59, 'POSTAGE': 66230.64, "PAPER CHAIN KIT 50'S CHRISTMAS ": 63791.94, 'ASSORTED COLOUR BIRD ORNAMENT': 58959.729999999996, 'CHILLI LIGHTS': 53768.060000000005}
+top_n_revenue_share: 9.96
+
+------------------------------------------------------------
+TEMPORAL ANALYSIS
+------------------------------------------------------------
+start_date: 2010-12-01 08:26:00
+end_date: 2011-12-09 12:50:00
+duration_days: 373
+invalid_dates: 0
+metric: Quantity
+frequency: D
+total_periods: 374
+missing_calendar_days: 69
+first_period_value: 26814.0
+last_period_value: 12949.0
+change_percentage: -51.70806295218916
+weekday_distribution: {'Thursday': 103857, 'Tuesday': 101808, 'Monday': 95111, 'Wednesday': 94565, 'Friday': 82193, 'Sunday': 64375}
+monthly_distribution: {11: 84711, 12: 68006, 10: 60742, 9: 50226, 7: 39518, 5: 37030, 6: 36874, 3: 36748, 8: 35284, 1: 35147, 4: 29916, 2: 27707}
+
+------------------------------------------------------------
+FEATURE READINESS
+------------------------------------------------------------
+start_date: 2010-12-01 08:26:00
+end_date: 2011-12-09 12:50:00
+target_mean: 9.55224954743324
+target_std: 218.08115785023386
+unique_groups: 4223
+duplicate_time_observations: 13574
+ready: False
+valid_rows: 541909
+invalid_rows: 0
+
+------------------------------------------------------------
+GENERATED AT
+------------------------------------------------------------
+2026-12-01T13:00:45
+
+============================================================
+END OF SIS INVESTIGATION REPORT
+============================================================
