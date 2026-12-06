@@ -1,0 +1,8 @@
+filter_stage,remaining_rows,excluded_cumulative
+allowed_business_category,522484,2977
+positive_quantity,510794,14667
+positive_unit_price,509260,16201
+non_cancellation,509260,16201
+non_null_customer,406311,119150
+non_null_invoice,406311,119150
+non_null_stockcode,406311,119150

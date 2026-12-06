@@ -1,0 +1,4 @@
+stockcode_normalized,rows,total_quantity,negative_quantity_rows,positive_quantity_rows,zero_quantity_rows,cancellation_rows,invoice_count,average_unit_price,line_value_diagnostic
+D,100,-1678,95,5,0,95,90,73.16199999999999,-7788.32
+M,854,1447,293,561,0,294,792,628.7531498829039,-14109.630000000001
+POST,865,3754,103,762,0,103,865,26.381757225433528,46092.36

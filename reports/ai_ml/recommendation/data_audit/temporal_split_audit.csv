@@ -1,0 +1,2 @@
+cutoff_date,train_invoices,test_invoices,train_products,test_products,train_customers,test_customers,unseen_test_products,unseen_test_customers,unseen_test_product_pct,unseen_test_customer_pct,train_start,train_end,test_start,test_end
+2010-10-22 13:27:00,15072,3894,3925,2913,3812,2053,83,473,2.8492962581531067,23.039454456892354,2009-12-01 07:45:00,2010-10-22 13:18:00,2010-10-22 13:27:00,2010-12-09 20:01:00

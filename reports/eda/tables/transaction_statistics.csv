@@ -1,0 +1,8 @@
+metric,value
+total_transaction_lines,525461.0
+eligible_product_sales_lines,509260.0
+unique_invoices,28816.0
+unique_products,4231.0
+unique_customers,4383.0
+total_gross_product_revenue,9838747.954
+total_product_quantity,5825568.0

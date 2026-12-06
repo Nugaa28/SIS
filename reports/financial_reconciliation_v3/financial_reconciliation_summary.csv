@@ -1,0 +1,24 @@
+metric,value
+Product gross revenue,9838747.954
+Product return candidate value,0.0
+Product cancellation value,247831.81
+Net product revenue,9590916.144
+Non-product gross transaction value,467144.06999999995
+Non-product return candidate value,0.0
+Non-product cancellation value,382397.13
+Total transaction gross value,10305892.024
+Total transaction return candidate value,0.0
+Total transaction cancellation value,630228.94
+Bad debt adjustment (signed),-136552.02000000002
+Other negative-price adjustment (signed),0.0
+Transaction operational net,9675663.084
+Transaction net including negative-price adjustments,9539111.064000001
+Transaction net direct row-level total,9539111.064
+Preprocessing net revenue comparator,9675663.083999999
+Invalid numeric rows,0.0
+Negative-price adjustment rows,3.0
+Bad debt adjustment rows,3.0
+Other negative-price rows,0.0
+Missing invoice rows,0.0
+Unclassified business category rows,0.0
+Total rows,525461.0

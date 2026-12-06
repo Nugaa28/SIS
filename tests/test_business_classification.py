@@ -1,28 +1,31 @@
-from src.data_loader import load_dataset
-from src.preprocessing import preprocess_retail
-from src.business_classification import classify_business_categories
 
-df = load_dataset("data/raw/Online Retail.xlsx")
+def test_business_classification_pipeline():
+    from src.data_loader import load_dataset
+    from src.preprocessing import preprocess_retail
+    from src.business_classification import classify_business_categories
+    from investigation.stockcode_analysis import classify_stockcode_patterns
 
-processed = preprocess_retail(df)
+    # 1. Load dataset
+    df = load_dataset("data/raw/Online Retail.xlsx")
 
-# Klasifikasi pola StockCode harus dijalankan lebih dahulu.
-from investigation.stockcode_analysis import classify_stockcode_patterns
+    # 2. Preprocessing
+    processed = preprocess_retail(df)
 
-classified = classify_stockcode_patterns(processed)
+    # 3. StockCode classification
+    classified = classify_stockcode_patterns(processed)
 
-business_classified = classify_business_categories(classified)
+    # 4. Business classification
+    business_classified = classify_business_categories(classified)
 
-print("\nBUSINESS CLASSIFICATION TEST")
+    # 5. Assertions
+    assert len(df) == len(business_classified)
 
-print("Original rows:", len(df))
-print("Processed rows:", len(processed))
-print("Classified rows:", len(business_classified))
+    assert business_classified["business_category"].notna().all()
 
-print("\nCategory distribution:")
-print(business_classified["business_category"].value_counts())
+    print("\nBUSINESS CLASSIFICATION TEST")
+    print("Original rows:", len(df))
+    print("Processed rows:", len(processed))
+    print("Classified rows:", len(business_classified))
 
-assert len(df) == len(business_classified)
-assert business_classified["business_category"].notna().all()
-
-print("\nTEST PASSED")
+    print("\nCategory distribution:")
+    print(business_classified["business_category"].value_counts())

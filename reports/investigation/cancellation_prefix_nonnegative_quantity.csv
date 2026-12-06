@@ -1,0 +1,2 @@
+source_row,InvoiceNo,StockCode,Description,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,is_cancellation_prefix,line_value_diagnostic
+76799,C496350,M,Manual,1,2010-02-01 08:24:00,373.57,,United Kingdom,True,373.57

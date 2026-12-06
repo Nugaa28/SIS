@@ -1,0 +1,27 @@
+{
+    "model_name": "Customer Segmentation",
+    "algorithm": "KMeans",
+    "created_at": "2026-12-06T00:07:19.486592",
+    "dataset": "D:\\SIS\\reports\\eda\\customer\\tables\\customer_rfm_metrics.csv",
+    "total_customers": 4285,
+    "features": [
+        "recency",
+        "frequency",
+        "monetary"
+    ],
+    "model_config": {
+        "algorithm": "lloyd",
+        "n_clusters": 4,
+        "random_state": 42,
+        "n_init": 20
+    },
+    "preprocessing_config": {
+        "transformation": "log1p",
+        "scaler": "RobustScaler"
+    },
+    "evaluation_metrics": {
+        "silhouette_score": 0.32906084182523876,
+        "davies_bouldin_index": 1.018110363879716
+    },
+    "sklearn_version": "1.9.1"
+}

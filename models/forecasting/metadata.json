@@ -1,0 +1,22 @@
+{
+    "model_name": "Sales Forecasting",
+    "algorithm": "Holt-Winters Exponential Smoothing",
+    "target": "net_product_revenue",
+    "dataset": "D:\\SIS\\data\\processed\\daily_product_sales.csv",
+    "training_observations": 374,
+    "training_start": "2009-12-01",
+    "training_end": "2010-12-09",
+    "model_config": {
+        "trend": "add",
+        "damped_trend": false,
+        "seasonal": "add",
+        "seasonal_periods": 7,
+        "initialization_method": "estimated",
+        "optimized": true,
+        "forecast_floor": 0.0
+    },
+    "frequency": "D",
+    "forecast_horizon_max": 90,
+    "statsmodels_version": "0.15.0",
+    "trained_at": "2026-12-05T19:16:44.383022+00:00"
+}

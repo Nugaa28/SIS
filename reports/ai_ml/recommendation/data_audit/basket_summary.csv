@@ -1,0 +1,2 @@
+total_invoices,total_customers,total_products,mean_products_per_invoice,median_products_per_invoice,min_products_per_invoice,max_products_per_invoice,single_product_invoices,multi_product_invoices,single_product_invoice_pct,multi_product_invoice_pct,invoices_with_multiple_customers,invoices_missing_date
+18966,4285,4008,20.755562585679638,15.0,1,250,1518,17448,8.003796267004113,91.99620373299588,0,0

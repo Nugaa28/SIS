@@ -1,30 +1,105 @@
 
-# Python virtual environment
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENT
+# ==========================================
 .venv/
 venv/
 env/
 
-# Python cache
+# ==========================================
+# PYTHON CACHE
+# ==========================================
 __pycache__/
 *.py[cod]
+*.pyo
 
-# Jupyter Notebook
+# ==========================================
+# PYTEST
+# ==========================================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# JUPYTER NOTEBOOK
+# ==========================================
 .ipynb_checkpoints/
 
-# Environment variables
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
 .env
+.env.*
+!.env.example
 
-# IDE
+# ==========================================
+# IDE AND EDITOR
+# ==========================================
 .vscode/
+.idea/
 
-# Raw datasets
+# ==========================================
+# NODE.JS
+# ==========================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# ==========================================
+# RAW DATASETS
+# ==========================================
 data/raw/
 
-# Raw datasets
-data/raw/
+# ==========================================
+# LARGE PROCESSED TRANSACTION DATASETS
+# ==========================================
+data/processed/processed_transactions*.csv
 
-# Large processed datasets
-/data/processed/processed_transactions.csv
+# Duplicate business classification output
+data/processed/business_category_audit.csv
 
-# Temporary files
+# Legacy pipeline output
+data/processed/daily_sales.csv
+
+# ==========================================
+# PRESERVED RUNTIME DATASETS
+# ==========================================
+!data/processed/daily_sales_v3.csv
+!data/processed/daily_product_sales.csv
+
+# ==========================================
+# TEMPORARY AND LOG FILES
+# ==========================================
 *.log
+*.tmp
+
+# ==========================================
+# BACKUP FILES
+# ==========================================
+*.bak
+
+# ==========================================
+# OS GENERATED FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# Generated project structure snapshot
+/structure.txt
+
+# ==========================================
+# LARGE INTERMEDIATE ANALYSIS OUTPUTS
+# ==========================================
+
+# Recommendation intermediate data
+reports/ai_ml/recommendation/data_audit/invoice_product_pairs.csv
+
+# Customer analysis intermediate data
+reports/eda/customer/tables/eligible_customer_transactions.csv
+
+# Financial reconciliation row-level audit
+reports/financial_reconciliation_v3/financial_reconciliation_row_audit.csv
+
+# Generated project structure snapshot
+/structure.txt

@@ -1,0 +1,5 @@
+cluster,distinct_products,customer_product_combinations,customers_with_products,cluster_customer_total,products_per_customer
+0,3140,28334,1391,1391,20.369518332135154
+1,3671,90375,1205,1205,75.0
+2,3855,116554,752,752,154.99202127659575
+3,3199,38591,937,937,41.18569903948773

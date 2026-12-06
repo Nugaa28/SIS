@@ -1,0 +1,8 @@
+audit_category,rows,percentage
+cancellation_negative_quantity,10205,82.79247119909135
+non_cancellation_negative_price,0,0.0
+non_cancellation_zero_price,2121,17.207528800908648
+non_cancellation_positive_price,0,0.0
+non_cancellation_missing_price,0,0.0
+unclassified,0,0.0
+TOTAL_NEGATIVE_QUANTITY,12326,100.0

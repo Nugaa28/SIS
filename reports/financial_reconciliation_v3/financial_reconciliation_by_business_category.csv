@@ -1,0 +1,11 @@
+business_category,row_count,gross_product_value,return_candidate_value,cancellation_value,product_net_contribution
+regular_product,522364,9837960.79,0.0,247795.21,9590165.58
+special_product,120,787.164,0.0,36.6,750.564
+financial_adjustment,77,0.0,0.0,0.0,0.0
+discount,100,0.0,0.0,0.0,0.0
+sample,41,0.0,0.0,0.0,0.0
+manual_adjustment,924,0.0,0.0,0.0,0.0
+shipping,1739,0.0,0.0,0.0,0.0
+test_record,17,0.0,0.0,0.0,0.0
+unverified,13,0.0,0.0,0.0,0.0
+voucher,66,0.0,0.0,0.0,0.0

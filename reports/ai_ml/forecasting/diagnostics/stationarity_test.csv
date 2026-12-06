@@ -1,0 +1,2 @@
+ADF Statistic,p_value,used_lag,observations,critical_value_1%,critical_value_5%,critical_value_10%,conclusion
+-2.4172245282591858,0.13693381068703248,14,359,-3.4486972813047574,-2.8696246923288418,-2.571077032068342,non_stationary

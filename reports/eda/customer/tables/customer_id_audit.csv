@@ -1,0 +1,11 @@
+metric,value
+eligible_sales_rows,509260.0
+valid_customer_id_rows,406311.0
+missing_customer_id_rows,102949.0
+valid_customer_id_pct,79.7845894042336
+missing_customer_id_pct,20.215410595766407
+unique_customers,4285.0
+revenue_with_customer_id,8673398.094
+revenue_without_customer_id,1165349.8599999999
+total_eligible_product_revenue,9838747.954
+revenue_without_customer_id_pct,11.84449348076063

@@ -1,0 +1,5 @@
+performance_segment,product_count,total_revenue,total_quantity
+high_volume_high_revenue,1785,8943394.69,5358065
+high_volume_low_revenue,333,130932.66,272397
+low_volume_high_revenue,332,471605.26,63327
+low_volume_low_revenue,1781,292815.344,131779

@@ -1,0 +1,141 @@
+InvoiceNo,StockCode,Description,Quantity,UnitPrice,fresh_category,processed_category,fresh_gross
+489597,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+489597,DCGS0068,DOGS NIGHT COLLAR,1,8.65,special_product,unverified,8.65
+490074,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+490745,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+491725,TEST001,This is a test product.,10,4.5,test_record,unverified,0.0
+491742,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+491744,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+491969,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+491969,DCGS0072,CAT CAMOUFLAGUE COLLAR,1,5.17,special_product,unverified,5.17
+491970,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+491971,DCGS0058,MISO PRETTY  GUM,2,0.83,special_product,unverified,1.66
+492226,DCGS0044,HANDZ-OFF CAR FRESHENER,1,2.57,special_product,unverified,2.57
+492303,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+492303,DCGS0072,CAT CAMOUFLAGUE COLLAR,2,5.17,special_product,unverified,10.34
+492425,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+492718,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+492722,TEST002,This is a test product.,1,1.0,test_record,unverified,0.0
+492782,DCGS0058,MISO PRETTY  GUM,1,0.83,special_product,unverified,0.83
+492783,DCGS0058,MISO PRETTY  GUM,2,0.83,special_product,unverified,1.66
+492783,DCGS0072,CAT CAMOUFLAGUE COLLAR,1,5.17,special_product,unverified,5.17
+493260,DCGS0058,MISO PRETTY  GUM,2,0.83,special_product,unverified,1.66
+493265,DCGS0066N,NAVY CUDDLES DOG HOODIE,1,8.65,special_product,unverified,8.65
+493268,DCGS0066N,,1,0.0,special_product,unverified,0.0
+493269,DCGS0066N,NAVY CUDDLES DOG HOODIE,1,8.65,special_product,unverified,8.65
+493289,DCGS0066N,,1,0.0,special_product,unverified,0.0
+493294,TEST002,,1,0.0,test_record,unverified,0.0
+493410,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+493412,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+494147,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+494450,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+494814,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+494918,DCGS0068,DOGS NIGHT COLLAR,1,8.47,special_product,unverified,8.47
+495295,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+495732,ADJUST,Adjustment by john on 26/01/2010 16,1,96.46,manual_adjustment,unverified,0.0
+495733,ADJUST,Adjustment by john on 26/01/2010 16,1,68.34,manual_adjustment,unverified,0.0
+495735,ADJUST,Adjustment by john on 26/01/2010 16,1,201.56,manual_adjustment,unverified,0.0
+495734,ADJUST,Adjustment by john on 26/01/2010 16,1,205.82,manual_adjustment,unverified,0.0
+C495737,ADJUST,Adjustment by john on 26/01/2010 16,-1,10.5,manual_adjustment,unverified,0.0
+495736,ADJUST,Adjustment by john on 26/01/2010 16,1,21.0,manual_adjustment,unverified,0.0
+C495740,ADJUST,Adjustment by john on 26/01/2010 16,-1,14.0,manual_adjustment,unverified,0.0
+C495738,ADJUST,Adjustment by john on 26/01/2010 16,-1,26.25,manual_adjustment,unverified,0.0
+C495739,ADJUST,Adjustment by john on 26/01/2010 16,-1,10.5,manual_adjustment,unverified,0.0
+C495744,ADJUST,Adjustment by john on 26/01/2010 16,-1,91.89,manual_adjustment,unverified,0.0
+495742,ADJUST,Adjustment by john on 26/01/2010 16,1,63.24,manual_adjustment,unverified,0.0
+C495741,ADJUST,Adjustment by john on 26/01/2010 16,-1,13.14,manual_adjustment,unverified,0.0
+C495743,ADJUST,Adjustment by john on 26/01/2010 16,-1,18.38,manual_adjustment,unverified,0.0
+495745,ADJUST,Adjustment by john on 26/01/2010 16,1,56.73,manual_adjustment,unverified,0.0
+495748,ADJUST,Adjustment by john on 26/01/2010 16,1,117.72,manual_adjustment,unverified,0.0
+495747,ADJUST,Adjustment by john on 26/01/2010 16,1,129.23,manual_adjustment,unverified,0.0
+495750,ADJUST,Adjustment by john on 26/01/2010 16,1,132.79,manual_adjustment,unverified,0.0
+495752,ADJUST,Adjustment by john on 26/01/2010 16,1,130.56,manual_adjustment,unverified,0.0
+C495751,ADJUST,Adjustment by john on 26/01/2010 16,-1,26.19,manual_adjustment,unverified,0.0
+495756,ADJUST,Adjustment by john on 26/01/2010 16,1,39.67,manual_adjustment,unverified,0.0
+495755,ADJUST,Adjustment by john on 26/01/2010 16,1,342.8,manual_adjustment,unverified,0.0
+495753,ADJUST,Adjustment by john on 26/01/2010 16,1,178.31,manual_adjustment,unverified,0.0
+495754,ADJUST,Adjustment by john on 26/01/2010 16,1,15.58,manual_adjustment,unverified,0.0
+C495757,ADJUST,Adjustment by john on 26/01/2010 16,-1,10.49,manual_adjustment,unverified,0.0
+495758,ADJUST,Adjustment by john on 26/01/2010 16,1,274.2,manual_adjustment,unverified,0.0
+C495759,ADJUST,Adjustment by john on 26/01/2010 16,-1,15.75,manual_adjustment,unverified,0.0
+495760,ADJUST,Adjustment by john on 26/01/2010 16,1,64.13,manual_adjustment,unverified,0.0
+C495761,ADJUST,Adjustment by john on 26/01/2010 16,-1,13.14,manual_adjustment,unverified,0.0
+C495762,ADJUST,Adjustment by john on 26/01/2010 16,-1,125.78,manual_adjustment,unverified,0.0
+495763,ADJUST,Adjustment by john on 26/01/2010 16,1,107.14,manual_adjustment,unverified,0.0
+C495764,ADJUST,Adjustment by john on 26/01/2010 16,-1,13.13,manual_adjustment,unverified,0.0
+495766,ADJUST,Adjustment by john on 26/01/2010 16,1,84.58,manual_adjustment,unverified,0.0
+C495767,ADJUST,Adjustment by john on 26/01/2010 16,-1,50.76,manual_adjustment,unverified,0.0
+C495769,ADJUST,Adjustment by john on 26/01/2010 16,-1,18.38,manual_adjustment,unverified,0.0
+C495770,ADJUST,Adjustment by john on 26/01/2010 16,-1,36.75,manual_adjustment,unverified,0.0
+C495771,ADJUST,Adjustment by john on 26/01/2010 16,-1,13.12,manual_adjustment,unverified,0.0
+C495772,ADJUST,Adjustment by john on 26/01/2010 16,-1,22.95,manual_adjustment,unverified,0.0
+495773,ADJUST,Adjustment by john on 26/01/2010 16,1,4.57,manual_adjustment,unverified,0.0
+495776,ADJUST,Adjustment by john on 26/01/2010 17,1,49.35,manual_adjustment,unverified,0.0
+495777,ADJUST,Adjustment by john on 26/01/2010 17,1,179.45,manual_adjustment,unverified,0.0
+C495778,ADJUST,Adjustment by john on 26/01/2010 17,-1,10.51,manual_adjustment,unverified,0.0
+495780,ADJUST,Adjustment by john on 26/01/2010 17,1,16.33,manual_adjustment,unverified,0.0
+C495779,ADJUST,Adjustment by john on 26/01/2010 17,-1,15.74,manual_adjustment,unverified,0.0
+495781,ADJUST,Adjustment by john on 26/01/2010 17,1,15.36,manual_adjustment,unverified,0.0
+495782,ADJUST,Adjustment by john on 26/01/2010 17,1,139.71,manual_adjustment,unverified,0.0
+495783,ADJUST,Adjustment by john on 26/01/2010 17,1,48.96,manual_adjustment,unverified,0.0
+495784,ADJUST,Adjustment by john on 26/01/2010 17,1,11.31,manual_adjustment,unverified,0.0
+C495785,ADJUST,Adjustment by john on 26/01/2010 17,-1,23.63,manual_adjustment,unverified,0.0
+495788,ADJUST,Adjustment by john on 26/01/2010 17,1,11.9,manual_adjustment,unverified,0.0
+C495789,ADJUST,Adjustment by john on 26/01/2010 17,-1,503.19,manual_adjustment,unverified,0.0
+C495790,ADJUST,Adjustment by john on 26/01/2010 17,-1,21.85,manual_adjustment,unverified,0.0
+495791,ADJUST,Adjustment by john on 26/01/2010 17,1,243.63,manual_adjustment,unverified,0.0
+495792,ADJUST,Adjustment by john on 26/01/2010 17,1,114.89,manual_adjustment,unverified,0.0
+C495793,ADJUST,Adjustment by john on 26/01/2010 17,-1,36.75,manual_adjustment,unverified,0.0
+495794,ADJUST,Adjustment by john on 26/01/2010 17,1,41.09,manual_adjustment,unverified,0.0
+495795,ADJUST,Adjustment by john on 26/01/2010 17,1,27.82,manual_adjustment,unverified,0.0
+C495796,ADJUST,Adjustment by john on 26/01/2010 17,-1,15.76,manual_adjustment,unverified,0.0
+495798,ADJUST,Adjustment by john on 26/01/2010 17,1,5117.03,manual_adjustment,unverified,0.0
+C495797,ADJUST,Adjustment by john on 26/01/2010 17,-1,10.51,manual_adjustment,unverified,0.0
+495799,ADJUST,Adjustment by john on 26/01/2010 17,1,81.61,manual_adjustment,unverified,0.0
+C495800,ADJUST,Adjustment by john on 26/01/2010 17,-1,103.5,manual_adjustment,unverified,0.0
+495801,ADJUST,Adjustment by john on 26/01/2010 17,1,77.52,manual_adjustment,unverified,0.0
+495802,ADJUST,Adjustment by john on 26/01/2010 17,1,387.54,manual_adjustment,unverified,0.0
+C495803,ADJUST,Adjustment by john on 26/01/2010 17,-1,59.1,manual_adjustment,unverified,0.0
+496722,DCGSSGIRL,,-1,0.0,special_product,unverified,0.0
+497819,TEST001,This is a test product.,5,0.0,test_record,unverified,0.0
+497843,TEST001,This is a test product.,5,0.0,test_record,unverified,0.0
+498699,DCGS0004,,-2,0.0,special_product,unverified,0.0
+498700,DCGS0062,,-1,0.0,special_product,unverified,0.0
+498701,DCGS0037,,-1,0.0,special_product,unverified,0.0
+499040,DCGSSBOY,,-90,0.0,special_product,unverified,0.0
+500695,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+500918,DCGS0058,MISO PRETTY  GUM,2,0.81,special_product,unverified,1.62
+501441,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+501832,DCGS0058,MISO PRETTY  GUM,6,0.81,special_product,unverified,4.86
+503549,DCGS0075,CAMOUFLAGUE DOG LEAD,1,12.72,special_product,unverified,12.72
+504188,TEST001,This is a test product.,5,4.5,test_record,unverified,0.0
+505684,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+507177,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+508643,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+C509473,ADJUST,Adjustment by Peter on 24/05/2010 1,-1,300.13,manual_adjustment,unverified,0.0
+C509474,ADJUST,Adjustment by Peter on 24/05/2010 1,-1,72.45,manual_adjustment,unverified,0.0
+C509475,ADJUST,Adjustment by Peter on 24/05/2010 1,-1,358.47,manual_adjustment,unverified,0.0
+511021,DCGS0041,HAYNES MINI-COOPER PLAYING CARDS,1,5.06,special_product,unverified,5.06
+512289,DCGS0037,KEY-RING CORKSCREW,1,12.72,special_product,unverified,12.72
+512911,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+513564,ADJUST2,Adjustment by Peter on Jun 25 2010 ,1,300.13,manual_adjustment,unverified,0.0
+513566,ADJUST2,Adjustment by Peter on Jun 25 2010 ,1,358.47,manual_adjustment,unverified,0.0
+513565,ADJUST2,Adjustment by Peter on Jun 25 2010 ,1,72.45,manual_adjustment,unverified,0.0
+514532,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+514835,DCGS0058,MISO PRETTY  GUM,1,0.81,special_product,unverified,0.81
+515609,DCGS0058,MISO PRETTY  GUM,2,0.81,special_product,unverified,1.62
+516146,DCGS0058,MISO PRETTY  GUM,1,0.85,special_product,unverified,0.85
+516470,DCGS0058,MISO PRETTY  GUM,1,0.85,special_product,unverified,0.85
+519027,DCGS0058,MISO PRETTY  GUM,1,0.85,special_product,unverified,0.85
+523696,DCGS0058,MISO PRETTY  GUM,2,0.85,special_product,unverified,1.7
+524765,DCGS0058,MISO PRETTY  GUM,1,0.85,special_product,unverified,0.85
+C525272,TEST001,This is a test product.,-1,4.5,test_record,unverified,0.0
+C525273,TEST001,This is a test product.,-1,4.5,test_record,unverified,0.0
+C525274,TEST001,This is a test product.,-1,4.5,test_record,unverified,0.0
+C525275,TEST001,This is a test product.,-2,4.5,test_record,unverified,0.0
+525772,SP1002,KID'S CHALKBOARD/EASEL,1,2.95,special_product,unverified,2.95
+525837,SP1002,KID'S CHALKBOARD/EASEL,4,2.95,special_product,unverified,11.8
+528613,DCGS0058,MISO PRETTY  GUM,2,0.95,special_product,unverified,1.9
+528886,DCGS0058,,1,0.0,special_product,unverified,0.0
+528952,DCGS0062,ROAD-RAGE CAR FRESHENER,1,2.51,special_product,unverified,2.51
+530135,SP1002,,-27,0.0,special_product,unverified,0.0

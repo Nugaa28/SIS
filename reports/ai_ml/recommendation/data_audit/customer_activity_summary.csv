@@ -1,0 +1,2 @@
+total_customers,single_invoice_customers,repeat_customers,repeat_customer_pct,mean_invoices_per_customer,median_invoices_per_customer,mean_unique_products_per_customer,median_unique_products_per_customer
+4285,1413,2872,67.024504084014,4.426137689614936,2.0,63.90991831971996,38.0
