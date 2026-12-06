@@ -1,4 +1,3 @@
-
 # Dokumentasi API - Sales Intelligence System
 
 ## 1. Pendahuluan
@@ -20,10 +19,10 @@ http://127.0.0.1:8000
 
 ### Format Komunikasi
 
-- Protokol: HTTP
-- Format request: JSON (untuk endpoint POST)
-- Format response: JSON
-- Dokumentasi interaktif: `/docs`
+- Protokol: HTTP.
+- Format request: JSON (untuk endpoint POST).
+- Format response: JSON.
+- Dokumentasi interaktif: `/docs`.
 
 ## 2. Ringkasan Endpoint
 
@@ -44,13 +43,13 @@ http://127.0.0.1:8000
 | 13 | POST | `/api/v1/ai/recommendation` | Menghasilkan rekomendasi produk |
 | 14 | POST | `/api/v1/ai/forecasting` | Menghasilkan prediksi pendapatan |
 
-## 3. Health Check
+## 3. Pemeriksaan Kesehatan Layanan (Health Check)
 
 ### 3.1 Pemeriksaan Aplikasi
 
 **GET** `/health`
 
-Memeriksa status aplikasi backend.
+Memeriksa status aplikasi Backend.
 
 Contoh response:
 
@@ -78,7 +77,7 @@ Contoh response:
 }
 ```
 
-## 4. Sales Analytics
+## 4. Analisis Penjualan (Sales Analytics)
 
 Seluruh endpoint pada bagian ini menggunakan prefix:
 
@@ -173,7 +172,7 @@ Response menggunakan struktur:
 }
 ```
 
-## 5. Customer Segmentation Dashboard
+## 5. Dasbor Segmentasi Pelanggan (Customer Segmentation Dashboard)
 
 Prefix:
 
@@ -236,7 +235,7 @@ Response:
 }
 ```
 
-## 6. AI Customer Segmentation
+## 6. AI - Segmentasi Pelanggan
 
 ### 6.1 Menjalankan Segmentasi
 
@@ -292,15 +291,15 @@ Response:
 }
 ```
 
-## 7. Product Recommendation
+## 7. Rekomendasi Produk (Product Recommendation)
 
 ### 7.1 Pencarian Katalog Produk
 
 **GET** `/api/v1/recommendations/catalog`
 
-Mencari produk berdasarkan StockCode atau nama produk.
+Mencari produk berdasarkan `StockCode` atau nama produk.
 
-Query parameters:
+Parameter query:
 
 | Parameter | Tipe | Ketentuan |
 |---|---|---|
@@ -375,7 +374,7 @@ Response:
 }
 ```
 
-## 8. Sales Forecasting
+## 8. Prediksi Penjualan (Sales Forecasting)
 
 ### 8.1 Menghasilkan Prediksi Pendapatan
 
@@ -416,7 +415,7 @@ Response:
 }
 ```
 
-## 9. Penanganan Error
+## 9. Penanganan Kesalahan (Error Handling)
 
 API menggunakan HTTP status code untuk menunjukkan hasil pemrosesan request.
 
@@ -443,7 +442,7 @@ Format response error FastAPI dapat berupa:
 - AI Segmentation, Recommendation, dan Forecasting dijalankan melalui modul integrasi AI.
 - Product Catalog membaca katalog dari model recommendation yang telah dimuat.
 - Endpoint forecasting tersedia pada Backend, tetapi belum menjadi fitur aktif pada Frontend.
-- Endpoint AI Segmentation tersedia untuk inferensi, tetapi tidak sama dengan endpoint dashboard segmentasi.
+- Endpoint AI Segmentation tersedia untuk inferensi, tetapi tidak sama dengan endpoint dasbor segmentasi.
 
 ## 11. Pengujian API
 
@@ -451,6 +450,6 @@ API dapat diuji melalui dokumentasi interaktif FastAPI:
 
 `http://127.0.0.1:8000/docs`
 
-Pengujian dapat dilakukan dengan memilih endpoint, memasukkan parameter atau request body, lalu menjalankan request melalui tombol Try it out.
+Pengujian dapat dilakukan dengan memilih endpoint, memasukkan parameter atau request body, lalu menjalankan request melalui tombol **Try it out**.
 
 Dokumentasi ini mengikuti implementasi API pada kode sumber SIS dan dapat diperbarui seiring perubahan sistem.

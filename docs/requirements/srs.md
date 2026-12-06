@@ -1,136 +1,136 @@
-﻿# Software Requirements Specification (SRS)
+# Spesifikasi Kebutuhan Perangkat Lunak (Software Requirements Specification/SRS)
 
-## 1. Introduction
+## 1. Pendahuluan
 
-### 1.1 Purpose
+### 1.1 Tujuan
 
-This document specifies the functional and non-functional requirements of the Sales Intelligence System (SIS). It serves as a reference for system development, testing, and evaluation.
+Dokumen ini menetapkan kebutuhan fungsional dan nonfungsional Sales Intelligence System (SIS). Dokumen ini digunakan sebagai acuan dalam pengembangan, pengujian, dan evaluasi sistem.
 
-### 1.2 System Scope
+### 1.2 Ruang Lingkup Sistem
 
-SIS is a web-based retail sales intelligence application that processes retail transaction data and provides analytical insights through sales analytics, customer segmentation, and product recommendations.
+SIS merupakan aplikasi analisis penjualan ritel berbasis web yang memproses data transaksi ritel dan menyediakan wawasan analitik melalui analisis penjualan, segmentasi pelanggan, serta rekomendasi produk.
 
-### 1.3 Intended Users
+### 1.3 Pengguna yang Dituju
 
-- Business users: review sales performance and customer insights.
-- System administrators or operators: manage application execution and data/model artifacts.
-- Project evaluators: review analytical outputs and system capabilities.
+- **Pengguna bisnis:** meninjau kinerja penjualan dan wawasan pelanggan.
+- **Administrator atau operator sistem:** mengelola eksekusi aplikasi serta dataset dan model artifacts.
+- **Evaluator proyek:** meninjau keluaran analitik dan kapabilitas sistem.
 
-## 2. Overall Description
+## 2. Deskripsi Umum
 
-### 2.1 Product Perspective
+### 2.1 Perspektif Produk
 
-SIS uses a modular architecture consisting of a React frontend, FastAPI backend, data processing modules, and AI/ML services. Analytical datasets and model artifacts are stored as files.
+SIS menggunakan arsitektur modular yang terdiri atas Frontend React, Backend FastAPI, modul pemrosesan data, dan layanan AI/ML. Dataset analitik dan model artifacts disimpan dalam bentuk file.
 
-### 2.2 Main System Modules
+### 2.2 Modul Utama Sistem
 
-- Overview Dashboard
-- Sales Analytics
-- Customer Segmentation
-- Product Recommendation
-- Backend API and AI/ML integration
+- Dasbor Utama (Overview Dashboard)
+- Analisis Penjualan (Sales Analytics)
+- Segmentasi Pelanggan (Customer Segmentation)
+- Rekomendasi Produk (Product Recommendation)
+- Integrasi Backend API dan AI/ML
 
-### 2.3 Operating Environment
+### 2.3 Lingkungan Operasional
 
-- Frontend: React and Vite
-- Backend: Python and FastAPI
-- Data processing: Python
-- Machine learning: K-Means and FP-Growth
-- Development environment: Windows and Python virtual environment
+- Frontend: React dan Vite
+- Backend: Python dan FastAPI
+- Pemrosesan data: Python
+- Machine Learning: K-Means dan FP-Growth
+- Lingkungan pengembangan: Windows dan Python virtual environment
 
-## 3. Functional Requirements
+## 3. Kebutuhan Fungsional
 
-### FR-01: Overview Dashboard
+### FR-01: Dasbor Utama (Overview Dashboard)
 
-- The system shall display key sales performance indicators.
-- The system shall display daily revenue trends.
-- The system shall display customer segment summaries.
-- The system shall display the availability status of AI/ML modules.
+- Sistem harus menampilkan indikator utama kinerja penjualan.
+- Sistem harus menampilkan tren pendapatan harian.
+- Sistem harus menampilkan ringkasan segmen pelanggan.
+- Sistem harus menampilkan status ketersediaan modul AI/ML.
 
-### FR-02: Sales Analytics
+### FR-02: Analisis Penjualan (Sales Analytics)
 
-- The system shall provide sales overview metrics.
-- The system shall display daily and monthly revenue summaries.
-- The system shall display sales activity by weekday.
-- The system shall provide revenue distribution analysis.
+- Sistem harus menyediakan metrik ringkasan penjualan.
+- Sistem harus menampilkan ringkasan pendapatan harian dan bulanan.
+- Sistem harus menampilkan aktivitas penjualan berdasarkan hari dalam minggu.
+- Sistem harus menyediakan analisis distribusi pendapatan.
 
-### FR-03: Customer Segmentation
+### FR-03: Segmentasi Pelanggan (Customer Segmentation)
 
-- The system shall use customer recency, frequency, and monetary features for segmentation.
-- The system shall assign customers to clusters using the trained K-Means model.
-- The system shall display customer counts and percentages for each cluster.
-- The system shall display cluster-level RFM profiles.
+- Sistem harus menggunakan fitur recency, frequency, dan monetary pelanggan untuk proses segmentasi.
+- Sistem harus menetapkan pelanggan ke dalam cluster menggunakan model K-Means yang telah dilatih.
+- Sistem harus menampilkan jumlah dan persentase pelanggan pada setiap cluster.
+- Sistem harus menampilkan profil RFM pada tingkat cluster.
 
-### FR-04: Product Recommendation
+### FR-04: Rekomendasi Produk (Product Recommendation)
 
-- The system shall provide a searchable product catalog.
-- The system shall allow users to select products as recommendation inputs.
-- The system shall generate product recommendations using the FP-Growth model.
-- The system shall display recommendation confidence, lift, and support values.
+- Sistem harus menyediakan katalog produk yang dapat dicari.
+- Sistem harus memungkinkan pengguna memilih produk sebagai masukan rekomendasi.
+- Sistem harus menghasilkan rekomendasi produk menggunakan model FP-Growth.
+- Sistem harus menampilkan nilai confidence, lift, dan support dari rekomendasi.
 
 ### FR-05: Backend API
 
-- The backend shall expose API endpoints for analytics, segmentation, and recommendations.
-- The backend shall return structured responses to frontend requests.
-- The backend shall provide a health-check endpoint.
+- Backend harus menyediakan endpoint API untuk analitik, segmentasi, dan rekomendasi.
+- Backend harus mengembalikan respons terstruktur terhadap permintaan Frontend.
+- Backend harus menyediakan endpoint health check.
 
-## 4. Non-Functional Requirements
+## 4. Kebutuhan Nonfungsional
 
-### NFR-01: Usability
+### NFR-01: Kemudahan Penggunaan (Usability)
 
-The frontend shall provide navigable modules and readable visualizations.
+Frontend harus menyediakan modul yang mudah dinavigasi dan visualisasi yang mudah dibaca.
 
-### NFR-02: Performance
+### NFR-02: Kinerja (Performance)
 
-The application shall process frontend requests through backend API endpoints and provide responses without requiring direct access to model files from the frontend.
+Aplikasi harus memproses permintaan Frontend melalui endpoint Backend API dan memberikan respons tanpa mengharuskan Frontend mengakses file model secara langsung.
 
-### NFR-03: Modularity
+### NFR-03: Modularitas (Modularity)
 
-The system shall separate frontend components, backend API routers, data processing modules, and AI/ML services.
+Sistem harus memisahkan komponen Frontend, router Backend API, modul pemrosesan data, dan layanan AI/ML.
 
-### NFR-04: Maintainability
+### NFR-04: Kemudahan Pemeliharaan (Maintainability)
 
-Core analytical and machine learning functions shall be organized into separate modules to support maintenance and testing.
+Fungsi analitik dan Machine Learning inti harus diorganisasikan ke dalam modul terpisah untuk mendukung pemeliharaan dan pengujian.
 
-### NFR-05: Data Integrity
+### NFR-05: Integritas Data (Data Integrity)
 
-Analytical outputs shall be derived from processed transaction data and validated datasets. Revenue metrics shall retain their defined calculation scope.
+Keluaran analitik harus berasal dari data transaksi yang telah diproses dan dataset yang telah divalidasi. Metrik pendapatan harus mempertahankan cakupan perhitungan yang telah ditetapkan.
 
-## 5. External Interface Requirements
+## 5. Kebutuhan Antarmuka Eksternal
 
-### 5.1 User Interface
+### 5.1 Antarmuka Pengguna
 
-The system shall provide a web-based interface with dashboard navigation, KPI cards, charts, customer segment summaries, and product recommendation controls.
+Sistem harus menyediakan antarmuka berbasis web yang mencakup navigasi dasbor, kartu KPI, grafik, ringkasan segmen pelanggan, dan kontrol rekomendasi produk.
 
-### 5.2 Software Interfaces
+### 5.2 Antarmuka Perangkat Lunak
 
-- Frontend communicates with the backend through HTTP API requests.
-- Backend services use processed datasets and saved model artifacts.
-- AI/ML services are accessed through backend integration modules.
+- Frontend berkomunikasi dengan Backend melalui permintaan HTTP API.
+- Layanan Backend menggunakan dataset hasil pemrosesan dan model artifacts yang telah disimpan.
+- Layanan AI/ML diakses melalui modul integrasi Backend.
 
-## 6. Constraints and Assumptions
+## 6. Batasan dan Asumsi
 
-- The current implementation uses file-based datasets and model artifacts.
-- The available analytical results depend on the supplied retail dataset.
-- Customer segmentation uses a trained K-Means model with three RFM features.
-- Product recommendation uses an FP-Growth association-rule model.
-- Sales forecasting is not currently exposed as an active frontend feature and remains planned.
+- Implementasi saat ini menggunakan dataset dan model artifacts berbasis file.
+- Hasil analitik yang tersedia bergantung pada dataset ritel yang diberikan.
+- Segmentasi pelanggan menggunakan model K-Means terlatih dengan tiga fitur RFM.
+- Rekomendasi produk menggunakan model association rules berbasis FP-Growth.
+- Sales forecasting belum tersedia sebagai fitur aktif pada Frontend dan masih direncanakan.
 
-## 7. Out of Scope
+## 7. Di Luar Cakupan
 
-- Real-time integration with a retail point-of-sale system.
-- Automated inventory management.
-- User authentication and role-based access control, unless implemented in a later development phase.
-- Production deployment and cloud infrastructure, unless implemented separately.
+- Integrasi real-time dengan sistem point-of-sale (POS) ritel.
+- Pengelolaan inventaris secara otomatis.
+- Autentikasi pengguna dan pengaturan hak akses berbasis peran, kecuali diterapkan pada tahap pengembangan berikutnya.
+- Deployment produksi dan infrastruktur cloud, kecuali diterapkan secara terpisah.
 
-## 8. Acceptance Criteria
+## 8. Kriteria Penerimaan
 
-- The overview dashboard successfully retrieves and displays its required API data.
-- Sales analytics displays the available revenue and transaction summaries.
-- Customer segmentation displays the four generated customer clusters.
-- Product recommendation accepts selected catalog products and returns recommendation results.
-- Backend API endpoints respond successfully for the supported application features.
+- Dasbor utama berhasil mengambil dan menampilkan data API yang dibutuhkan.
+- Analisis penjualan menampilkan ringkasan pendapatan dan transaksi yang tersedia.
+- Segmentasi pelanggan menampilkan empat cluster pelanggan yang dihasilkan.
+- Rekomendasi produk menerima produk yang dipilih dari katalog dan mengembalikan hasil rekomendasi.
+- Endpoint Backend API memberikan respons yang berhasil untuk fitur aplikasi yang didukung.
 
-## 9. Document Status
+## 9. Status Dokumen
 
-This SRS describes the current implemented scope of SIS. Planned or future capabilities are explicitly distinguished from active features.
+SRS ini menjelaskan cakupan SIS yang telah diimplementasikan saat ini. Kapabilitas yang masih direncanakan atau akan dikembangkan pada masa mendatang dibedakan secara eksplisit dari fitur yang telah aktif.

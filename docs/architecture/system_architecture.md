@@ -1,43 +1,43 @@
-﻿# SIS - System Architecture
+# SIS - Arsitektur Sistem
 
-## 1. System Overview
+## 1. Gambaran Umum Sistem
 
-Sales Intelligence System (SIS) is a web-based retail analytics application built using a modular architecture. It combines transaction data processing, analytical services, and machine learning models to provide sales insights, customer segmentation, and product recommendations.
+Sales Intelligence System (SIS) merupakan aplikasi analisis ritel berbasis web yang dibangun menggunakan arsitektur modular. Sistem ini menggabungkan pemrosesan data transaksi, layanan analitik, dan model Machine Learning untuk menyediakan wawasan penjualan, segmentasi pelanggan, serta rekomendasi produk.
 
-## 2. Technology Stack
+## 2. Teknologi yang Digunakan
 
-| Layer | Technology |
+| Lapisan | Teknologi |
 |---|---|
 | Frontend | React, Vite, Tailwind CSS, Recharts |
 | Backend | Python, FastAPI |
-| Data Processing | Python, Pandas |
-| Customer Segmentation | K-Means |
-| Product Recommendation | FP-Growth |
-| Data Storage | CSV datasets and serialized model artifacts |
+| Pemrosesan Data | Python, Pandas |
+| Segmentasi Pelanggan | K-Means |
+| Rekomendasi Produk | FP-Growth |
+| Penyimpanan Data | Dataset CSV dan model artifacts yang diserialisasi |
 
-## 3. System Architecture Diagram
+## 3. Diagram Arsitektur Sistem
 
-`mermaid
+```mermaid
 flowchart TB
-    U[Business User]
+    U[Pengguna Bisnis]
     subgraph FE[Frontend - React]
-        O[Overview Dashboard]
-        S[Sales Analytics]
-        C[Customer Segmentation]
-        R[Product Recommendation]
+        O[Dasbor Utama]
+        S[Analisis Penjualan]
+        C[Segmentasi Pelanggan]
+        R[Rekomendasi Produk]
     end
     subgraph BE[Backend - FastAPI]
         API[REST API]
-        A[Analytics Router]
-        SG[Segmentation Router]
-        RC[Recommendation Router]
-        INT[AI Integration]
+        A[Router Analitik]
+        SG[Router Segmentasi]
+        RC[Router Rekomendasi]
+        INT[Integrasi AI]
     end
-    subgraph SERVICES[Data and AI Services]
-        DP[Data Processing Modules]
-        KM[K-Means Service]
-        FP[FP-Growth Service]
-        DS[(Processed CSV Datasets)]
+    subgraph SERVICES[Layanan Data dan AI]
+        DP[Modul Pemrosesan Data]
+        KM[Layanan K-Means]
+        FP[Layanan FP-Growth]
+        DS[(Dataset CSV Hasil Pemrosesan)]
         MA[(Model Artifacts)]
     end
     U --> FE
@@ -53,27 +53,27 @@ flowchart TB
     DP --> DS
     KM --> MA
     FP --> MA
-`"
-"
+```
 
+## 4. Alur Pemrosesan Data
 
-`mermaid
+```mermaid
 flowchart TD
-    RAW[Raw Retail Dataset]
-    PRE[Data Validation and Preprocessing]
-    PROC[Processed Transaction Dataset]
-    EDA[Exploratory Data Analysis]
-    RFM[Customer RFM Metrics]
-    SCORE[RFM Scoring]
-    SEG[K-Means Customer Segmentation]
-    ASSIGN[Customer Segment Assignments]
-    PROFILE[Customer Segment Profiles]
-    BASKET[Transaction Basket Preparation]
-    FPG[FP-Growth Recommendation Model]
-    CATALOG[Product Catalog]
-    ANALYTICS[Sales Analytics Outputs]
-    DASH[Frontend Dashboard]
-    RECO[Product Recommendations]
+    RAW[Dataset Transaksi Ritel Mentah]
+    PRE[Validasi dan Prapemrosesan Data]
+    PROC[Dataset Transaksi Hasil Pemrosesan]
+    EDA[Analisis Data Eksploratif]
+    RFM[Metrik RFM Pelanggan]
+    SCORE[Penilaian RFM]
+    SEG[Segmentasi Pelanggan K-Means]
+    ASSIGN[Penetapan Segmen Pelanggan]
+    PROFILE[Profil Segmen Pelanggan]
+    BASKET[Persiapan Keranjang Transaksi]
+    FPG[Model Rekomendasi FP-Growth]
+    CATALOG[Katalog Produk]
+    ANALYTICS[Hasil Analisis Penjualan]
+    DASH[Dasbor Frontend]
+    RECO[Rekomendasi Produk]
     RAW --> PRE --> PROC
     PROC --> EDA
     PROC --> RFM --> SCORE
@@ -88,30 +88,30 @@ flowchart TD
     PROFILE --> DASH
     CATALOG --> DASH
     FPG --> RECO --> DASH
-`"
-"
+```
 
+## 5. Komponen Frontend
 
-- Overview: summarizes sales performance and AI/ML module status.
-- Sales Analytics: presents revenue trends, transaction summaries, and sales distributions.
-- Customer Segmentation: presents customer cluster distributions and RFM profiles.
-- Product Recommendation: allows product selection and displays FP-Growth recommendations.
+- **Dasbor Utama (Overview):** merangkum kinerja penjualan dan status modul AI/ML.
+- **Analisis Penjualan (Sales Analytics):** menyajikan tren pendapatan, ringkasan transaksi, dan distribusi penjualan.
+- **Segmentasi Pelanggan (Customer Segmentation):** menyajikan distribusi cluster pelanggan dan profil RFM.
+- **Rekomendasi Produk (Product Recommendation):** memungkinkan pengguna memilih produk dan menampilkan rekomendasi yang dihasilkan FP-Growth.
 
-## 6. Backend Components
+## 6. Komponen Backend
 
-- Analytics API: provides aggregated sales metrics and revenue summaries.
-- Customer Segmentation API: provides cluster profiles, distributions, and model overview.
-- Recommendation API: provides product catalog search and recommendation inference.
-- AI Integration: connects backend requests to the relevant machine learning services.
+- **Analytics API:** menyediakan metrik penjualan agregat dan ringkasan pendapatan.
+- **Customer Segmentation API:** menyediakan profil cluster, distribusi pelanggan, dan ringkasan model.
+- **Recommendation API:** menyediakan pencarian katalog produk dan inferensi rekomendasi.
+- **AI Integration:** menghubungkan permintaan dari Backend dengan layanan Machine Learning yang sesuai.
 
-## 7. Architectural Notes
+## 7. Catatan Arsitektur
 
-- SIS follows a modular monolith approach. The frontend and backend are separate applications, while backend capabilities are organized into modules.
-- Data exchange between frontend and backend uses HTTP API requests.
-- Analytical datasets and trained models are stored as files.
-- The current frontend actively exposes analytics, segmentation, and recommendation features.
-- Forecasting exists in the backend codebase but is not yet an active frontend feature.
+- SIS menerapkan pendekatan Modular Monolith. Frontend dan Backend merupakan aplikasi terpisah, sedangkan kapabilitas Backend diorganisasikan ke dalam beberapa modul.
+- Pertukaran data antara Frontend dan Backend menggunakan permintaan HTTP API.
+- Dataset analitik dan model yang telah dilatih disimpan dalam bentuk file.
+- Frontend saat ini menyediakan fitur analitik, segmentasi, dan rekomendasi.
+- Forecasting telah tersedia dalam basis kode Backend, tetapi belum menjadi fitur aktif pada Frontend.
 
-## 8. Architecture Scope
+## 8. Cakupan Arsitektur
 
-This document describes the current implementation. It does not imply the existence of a relational database, distributed microservices, real-time POS integration, or production deployment.
+Dokumen ini menjelaskan implementasi sistem saat ini. Arsitektur tersebut tidak menyatakan adanya database relasional, microservices terdistribusi, integrasi POS secara real-time, ataupun deployment ke lingkungan produksi.

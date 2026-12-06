@@ -1,66 +1,63 @@
-﻿# SIS - Logical Data Model
+# SIS - Model Data Logis
 
-## 1. Overview
+## 1. Gambaran Umum
 
-SIS uses a file-based data pipeline. Transaction data is processed into analytical datasets and consumed by analytics and AI/ML services. No relational database is assumed in this model.
+SIS menggunakan pipeline data berbasis file. Data transaksi diproses menjadi dataset analitik, kemudian digunakan oleh layanan analitik dan AI/ML. Model ini tidak mengasumsikan penggunaan database relasional.
 
-## 2. Data Sources
+## 2. Sumber Data
 
-| Dataset | Location | Description |
+| Dataset | Lokasi | Deskripsi |
 |---|---|---|
-| Raw Retail Data | data/raw/Online Retail.xlsx | Original transaction dataset |
-| Processed Transactions | data/processed/processed_transactions_v3.csv | Transaction-level records with validation flags and revenue calculations |
+| Data Ritel Mentah | `data/raw/Online Retail.xlsx` | Dataset transaksi asli |
+| Data Transaksi Hasil Pemrosesan | `data/processed/processed_transactions_v3.csv` | Catatan pada tingkat transaksi yang dilengkapi penanda validasi dan perhitungan pendapatan |
 
-## 3. Customer Analytics Data
+## 3. Data Analitik Pelanggan
 
-| Dataset | Rows | Columns | Purpose |
+| Dataset | Baris | Kolom | Tujuan |
 |---|---:|---:|---|
-| customer_rfm_metrics.csv | 4,285 | 11 | Customer-level RFM and behavioral metrics |
-| customer_rfm_scored.csv | 4,285 | 16 | RFM metrics with R, F, M and combined scores |
-| customer_segment_assignments.csv | 4,285 | 5 | Customer RFM features and assigned cluster |
-| customer_segment_profiles.csv | 4 | 6 | Aggregate statistics for each customer cluster |
+| `customer_rfm_metrics.csv` | 4.285 | 11 | Metrik RFM dan perilaku pada tingkat pelanggan |
+| `customer_rfm_scored.csv` | 4.285 | 16 | Metrik RFM beserta skor R, F, M, dan skor gabungan |
+| `customer_segment_assignments.csv` | 4.285 | 5 | Fitur RFM pelanggan dan cluster yang ditetapkan |
+| `customer_segment_profiles.csv` | 4 | 6 | Statistik agregat untuk setiap cluster pelanggan |
 
-## 4. Customer RFM Metrics
+## 4. Metrik RFM Pelanggan
 
-Primary identifier: CustomerID.
+Identifier utama: `CustomerID`.
 
-Core segmentation features:
-- recency: days since the customer's last purchase
-- frequency: purchase frequency
-- monetary: customer monetary value
+Fitur utama untuk segmentasi:
+- `recency`: jumlah hari sejak pembelian terakhir pelanggan.
+- `frequency`: frekuensi pembelian.
+- `monetary`: nilai moneter pelanggan.
 
-Additional metrics include first_purchase_date, last_purchase_date, average_order_value, total_quantity, sales_lines, active_sales_days, and customer_lifetime_days.
+Metrik tambahan mencakup `first_purchase_date`, `last_purchase_date`, `average_order_value`, `total_quantity`, `sales_lines`, `active_sales_days`, dan `customer_lifetime_days`.
 
-## 5. Segmentation Data Flow
+## 5. Alur Data Segmentasi
 
-`	ext
-Raw Retail Transactions
-        |
-        v
-Processed Transactions
-        |
-        v
-Customer RFM Metrics
-        |
-        +------> Customer RFM Scoring
-        |
-        v
-K-Means Segmentation
-        |
-        +------> Customer Segment Assignments
-        |
-        +------> Customer Segment Profiles
-`"
-"
+```mermaid
+flowchart TD
+    RAW[Transaksi Ritel Mentah]
+    PROC[Transaksi Hasil Pemrosesan]
+    RFM[Metrik RFM Pelanggan]
+    SCORE[Penilaian RFM]
+    SEG[Segmentasi K-Means]
+    ASSIGN[Penetapan Segmen Pelanggan]
+    PROFILE[Profil Segmen Pelanggan]
+    RAW --> PROC --> RFM
+    RFM --> SCORE
+    RFM --> SEG
+    SEG --> ASSIGN
+    SEG --> PROFILE
+```
 
+## 6. Keluaran Data Segmentasi
 
-Customer Segment Assignments contains CustomerID, recency, frequency, monetary, and cluster.
+`Customer Segment Assignments` berisi `CustomerID`, `recency`, `frequency`, `monetary`, dan `cluster`.
 
-Customer Segment Profiles contains cluster, customer_count, recency_median, frequency_median, monetary_median, and customer_percentage.
+`Customer Segment Profiles` berisi `cluster`, `customer_count`, `recency_median`, `frequency_median`, `monetary_median`, dan `customer_percentage`.
 
-## 7. Notes and Limitations
+## 7. Catatan dan Batasan
 
-- The segmentation model uses recency, frequency, and monetary as its core input features.
-- RFM scoring is a separate analytical output and should not be confused with the K-Means cluster assignment.
-- CSV files represent analytical datasets and model outputs, not relational database tables.
-- Relationships between datasets are logical data lineage relationships, not enforced database foreign keys.
+- Model segmentasi menggunakan `recency`, `frequency`, dan `monetary` sebagai fitur masukan utama.
+- Penilaian RFM merupakan keluaran analitik yang terpisah dan tidak boleh disamakan dengan penetapan cluster oleh K-Means.
+- File CSV merepresentasikan dataset analitik dan keluaran model, bukan tabel database relasional.
+- Hubungan antar-dataset merupakan hubungan alur asal-usul data (logical data lineage), bukan relasi foreign key yang diberlakukan oleh database.

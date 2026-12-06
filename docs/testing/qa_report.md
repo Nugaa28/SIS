@@ -1,5 +1,4 @@
-
-# Testing & Quality Assurance Report
+# Laporan Pengujian dan Penjaminan Kualitas (Testing & Quality Assurance Report)
 ## Sales Intelligence System (SIS)
 
 ## 1. Pendahuluan
@@ -26,8 +25,8 @@ Pengujian mencakup:
 |---|---|
 | Sistem Operasi | Windows |
 | Bahasa Backend | Python 3.12 |
-| Backend Framework | FastAPI |
-| Frontend Framework | React |
+| Kerangka Kerja Backend | FastAPI |
+| Kerangka Kerja Frontend | React |
 | Build Tool | Vite |
 | Styling | Tailwind CSS |
 | Visualisasi | Recharts |
@@ -43,20 +42,20 @@ Pengujian dilakukan terhadap seluruh 14 endpoint yang tersedia pada Backend.
 
 | Kelompok | Endpoint | Method | Hasil |
 |---|---|---|---|
-| Health Check | `/health` | GET | Berhasil |
-| Health Check AI | `/api/v1/ai/health` | GET | Berhasil |
-| Analytics | `/api/v1/analytics/overview` | GET | Berhasil |
-| Analytics | `/api/v1/analytics/revenue/daily` | GET | Berhasil |
-| Analytics | `/api/v1/analytics/revenue/monthly` | GET | Berhasil |
-| Analytics | `/api/v1/analytics/sales/weekday` | GET | Berhasil |
-| Analytics | `/api/v1/analytics/revenue/distribution` | GET | Berhasil |
-| Customer Segmentation | `/api/v1/segmentation/overview` | GET | Berhasil |
-| Customer Segmentation | `/api/v1/segmentation/profiles` | GET | Berhasil |
-| Customer Segmentation | `/api/v1/segmentation/distribution` | GET | Berhasil |
-| Product Catalog | `/api/v1/recommendations/catalog?q=tea` | GET | Berhasil |
-| AI Segmentation | `/api/v1/ai/segmentation` | POST | Berhasil |
-| AI Recommendation | `/api/v1/ai/recommendation` | POST | Berhasil |
-| AI Forecasting | `/api/v1/ai/forecasting` | POST | Berhasil |
+| Pemeriksaan Kesehatan | `/health` | GET | Berhasil |
+| Pemeriksaan Kesehatan AI | `/api/v1/ai/health` | GET | Berhasil |
+| Analitik | `/api/v1/analytics/overview` | GET | Berhasil |
+| Analitik | `/api/v1/analytics/revenue/daily` | GET | Berhasil |
+| Analitik | `/api/v1/analytics/revenue/monthly` | GET | Berhasil |
+| Analitik | `/api/v1/analytics/sales/weekday` | GET | Berhasil |
+| Analitik | `/api/v1/analytics/revenue/distribution` | GET | Berhasil |
+| Segmentasi Pelanggan | `/api/v1/segmentation/overview` | GET | Berhasil |
+| Segmentasi Pelanggan | `/api/v1/segmentation/profiles` | GET | Berhasil |
+| Segmentasi Pelanggan | `/api/v1/segmentation/distribution` | GET | Berhasil |
+| Katalog Produk | `/api/v1/recommendations/catalog?q=tea` | GET | Berhasil |
+| Segmentasi AI | `/api/v1/ai/segmentation` | POST | Berhasil |
+| Rekomendasi AI | `/api/v1/ai/recommendation` | POST | Berhasil |
+| Forecasting AI | `/api/v1/ai/forecasting` | POST | Berhasil |
 
 **Ringkasan hasil:**
 
@@ -69,37 +68,37 @@ Pengujian dilakukan terhadap seluruh 14 endpoint yang tersedia pada Backend.
 
 Ketiga layanan AI berhasil dijalankan melalui endpoint Backend.
 
-**a. Customer Segmentation**
+**a. Segmentasi Pelanggan (Customer Segmentation)**
 
 Pengujian menggunakan dua data pelanggan dengan fitur RFM.
 
 Hasil:
-- Status: `success`
-- Model: `Customer Segmentation`
-- Jumlah pelanggan: 2
+- Status: `success`.
+- Model: `Customer Segmentation`.
+- Jumlah pelanggan: 2.
 - Kedua pelanggan berhasil memperoleh label cluster.
 
-**b. Product Recommendation**
+**b. Rekomendasi Produk (Product Recommendation)**
 
 Pengujian menggunakan kode produk `21846` dan `21934`.
 
 Hasil:
-- Status: `success`
-- Model: `FP-Growth Recommendation`
-- Produk rekomendasi: `21935`
-- Nama produk: `SUKI SHOULDER BAG`
-- Confidence: sekitar 45,25%
-- Lift: sekitar 27,87
+- Status: `success`.
+- Model: `FP-Growth Recommendation`.
+- Produk rekomendasi: `21935`.
+- Nama produk: `SUKI SHOULDER BAG`.
+- Confidence: sekitar 45,25%.
+- Lift: sekitar 27,87.
 
-**c. Sales Forecasting**
+**c. Prediksi Penjualan (Sales Forecasting)**
 
 Pengujian dilakukan dengan horizon prediksi tujuh hari.
 
 Hasil:
-- Status: `success`
-- Model: `Sales Forecasting`
-- Target: `net_product_revenue`
-- Horizon: 7 hari
+- Status: `success`.
+- Model: `Sales Forecasting`.
+- Target: `net_product_revenue`.
+- Horizon: 7 hari.
 - Periode prediksi: 10-16 Desember 2010.
 - Model berhasil menghasilkan nilai prediksi untuk seluruh periode.
 
@@ -118,7 +117,7 @@ Seluruh skenario berhasil ditolak menggunakan HTTP 422 sesuai validasi input Fas
 
 ## 5. Hasil Pengujian Frontend
 
-### 5.1 Build Frontend
+### 5.1 Proses Build Frontend
 
 Perintah pengujian:
 
@@ -135,7 +134,7 @@ Hasil:
 Catatan performa:
 - Ukuran JavaScript hasil build sekitar 854,11 kB sebelum kompresi.
 - Ukuran gzip sekitar 249,93 kB.
-- Vite memberikan peringatan ukuran bundle melebihi 500 kB.
+- Vite memberikan peringatan karena ukuran bundle melebihi 500 kB.
 
 Peringatan tersebut tidak menggagalkan proses build, tetapi menjadi bahan optimasi berikutnya melalui code splitting atau lazy loading.
 
@@ -145,10 +144,10 @@ Pemeriksaan dilakukan melalui aplikasi Frontend yang dijalankan secara lokal.
 
 | Modul | Hasil Pengujian |
 |---|---|
-| Overview Dashboard | Berhasil ditampilkan |
-| Sales Analytics | Berhasil ditampilkan |
-| Customer Segmentation | Berhasil ditampilkan |
-| Product Recommendation | Berhasil diuji secara end-to-end |
+| Dasbor Utama (Overview Dashboard) | Berhasil ditampilkan |
+| Analisis Penjualan (Sales Analytics) | Berhasil ditampilkan |
+| Segmentasi Pelanggan (Customer Segmentation) | Berhasil ditampilkan |
+| Rekomendasi Produk (Product Recommendation) | Berhasil diuji secara end-to-end |
 | Navigasi Sidebar | Berfungsi |
 | Tampilan parameter dan informasi | Berhasil ditampilkan |
 
@@ -187,7 +186,7 @@ Gross Revenue
 
 Hasil agregasi pendapatan harian, bulanan, dan berdasarkan hari dalam minggu telah direkonsiliasi dengan total pendapatan temporal.
 
-### 6.2 Validasi Customer Segmentation
+### 6.2 Validasi Segmentasi Pelanggan
 
 Model segmentasi menggunakan K-Means dengan empat cluster.
 
@@ -200,7 +199,7 @@ Model segmentasi menggunakan K-Means dengan empat cluster.
 
 Hasil model berhasil disimpan dan digunakan oleh layanan Backend.
 
-### 6.3 Evaluasi Product Recommendation
+### 6.3 Evaluasi Rekomendasi Produk
 
 Model rekomendasi menggunakan algoritma FP-Growth dengan konfigurasi utama minimum support 0,005.
 
@@ -236,7 +235,7 @@ Forecasting telah berhasil diuji melalui API, tetapi belum diintegrasikan sebaga
 | No. | Temuan | Dampak | Tindak Lanjut |
 |---|---|---|---|
 | 1 | Ukuran bundle JavaScript melebihi 500 kB | Potensi waktu pemuatan lebih lama | Pertimbangkan lazy loading dan code splitting |
-| 2 | Forecasting belum aktif pada Frontend | Prediksi belum dapat digunakan melalui dashboard | Pengembangan integrasi lanjutan |
+| 2 | Forecasting belum aktif pada Frontend | Prediksi belum dapat digunakan melalui dasbor | Pengembangan integrasi lanjutan |
 | 3 | Pengujian keamanan dan performa beban belum dilakukan | Kualitas pada skenario penggunaan intensif belum diketahui | Pengujian lanjutan |
 
 Temuan di atas tidak menghalangi keberhasilan pengujian fungsional yang telah dilakukan, tetapi tetap menjadi bagian dari pengembangan sistem berikutnya.
