@@ -190,7 +190,7 @@ export default function Overview() {
                 <p className="text-sm">Sales Forecasting</p>
               </div>
               <p className="text-xs text-slate-400 mt-2">
-                Planned for a future development phase
+                Backend API available · UI integration pending
               </p>
             </div>
           </div>
@@ -302,3 +302,4 @@ export default function Overview() {
     </main>
   );
 }
+

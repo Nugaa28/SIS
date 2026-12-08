@@ -1,8 +1,9 @@
-﻿import {
+import {
   LayoutDashboard,
   ChartNoAxesCombined,
   Users,
   ShoppingBasket,
+  TrendingUp,
   Settings,
 } from "lucide-react";
 
@@ -13,6 +14,7 @@ const navigation = [
   { label: "Sales Analytics", path: "/sales", icon: ChartNoAxesCombined },
   { label: "Customer Segmentation", path: "/customers", icon: Users },
   { label: "Product Recommendation", path: "/recommendations", icon: ShoppingBasket },
+  { label: "Sales Forecasting", path: "/forecasting", icon: TrendingUp },
 ];
 
 export default function Sidebar() {
